@@ -1,75 +1,40 @@
 <!doctype html>
-<html lang="ko">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <meta name="color-scheme" content="light dark">
-  <title>플랜크루 시작하기</title>
-  <style>
-    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
-    * { box-sizing: border-box; }
-    body { margin: 0; line-height: 1.6; }
-    main { width: min(100% - 32px, 880px); margin: 40px auto; }
-    h1, h2, p { margin: 0; }
-    h1 { font-size: clamp(24px, 7vw, 38px); }
-    h2 { font-size: 20px; }
-    nav, .platforms { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 16px; }
-    nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding-inline: 8px; }
-    section { flex: 1 1 235px; border: 1px solid ButtonBorder; border-radius: 16px; padding: 16px; min-width: 0; overflow-wrap: anywhere; }
-    ol { padding-inline-start: 24px; margin-block: 10px; }
-    li + li { margin-block-start: 6px; }
-    .get { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
-    .crew { margin-top: 24px; }
-  </style>
-</head>
-<body>
-  <main>
-    <header>
-      <h1>플랜크루 시작하기</h1>
-      <p>친구가 보낸 초대 코드가 있으면 따로 적어 두세요.</p>
-    </header>
-    <nav aria-label="사용하는 기기">
-      <a href="#android">안드로이드</a><a href="#pc">Windows PC</a><a href="#web">웹</a>
-    </nav>
-    <div class="platforms">
-      <section id="android">
-        <h2>안드로이드</h2>
-        <ol>
-          <li>안드로이드용 플랜크루 설치 파일을 받아요.</li>
-          <li>받은 파일을 열고 기기에서 안내하는 순서대로 설치해요.</li>
-          <li>홈 화면에서 플랜크루를 열어요.</li>
-        </ol>
-        <a class="get" href="./plancrew.apk">안드로이드 설치 파일 받기</a>
-      </section>
-      <section id="pc">
-        <h2>Windows PC</h2>
-        <ol>
-          <li>Windows용 플랜크루 설치 파일을 받아요.</li>
-          <li>받은 설치 파일을 실행해요.</li>
-          <li>시작 메뉴에서 플랜크루를 열어요.</li>
-        </ol>
-        <a class="get" href="https://github.com/arte4407-hub/plancrew-app/releases/latest/download/plancrew-setup.exe">Windows 설치 파일 받기</a>
-      </section>
-      <section id="web">
-        <h2>웹</h2>
-        <ol>
-          <li>브라우저에서 플랜크루 웹 주소를 열어요.</li>
-          <li>아이폰 Safari에서는 공유 버튼을 누르고 홈 화면에 추가를 골라요.</li>
-          <li>안드로이드 Chrome에서는 메뉴에서 홈 화면에 추가나 앱 설치를 골라요.</li>
-        </ol>
-        <a class="get" href="./">웹으로 열기</a>
-      </section>
-    </div>
-    <section class="crew" aria-labelledby="crew-title">
-      <h2 id="crew-title">친구와 함께 시작하기</h2>
-      <ol>
-        <li>플랜크루를 열고 계정을 만들거나 로그인해요.</li>
-        <li>시작 방법에서 친구와 함께를 골라요.</li>
-        <li>크루 들어가기에서 친구가 준 초대 코드를 넣어요.</li>
-      </ol>
-      <p>일정만 쓰려면 로그인 없이 시작할 수 있어요.</p>
-    </section>
-  </main>
-</body>
-</html>
+<html lang="ko"><head><meta charset="utf-8"><title>플랜크루 받기</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#D39E9A">
+<meta property="og:title" content="플랜크루 받기"><meta property="og:description" content="혼자 세운 계획, 같이 크는 하루"><meta property="og:image" content="https://arte4407-hub.github.io/plancrew-app/share.jpg"><meta property="og:url" content="https://arte4407-hub.github.io/plancrew-app/start.html">
+<link rel="icon" href="icon-180.png"><link rel="apple-touch-icon" href="icon-180.png">
+<style>*{box-sizing:border-box;margin:0}body{background:#F3F4F6;color:#28272E;font:17px/1.55 system-ui,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;word-break:keep-all}
+header{background:#D39E9A;padding:40px 20px 34px}header>div,main{max-width:560px;margin:auto}h1{font-size:40px;line-height:1.1;letter-spacing:-.03em}header p{margin-top:8px;font-weight:600}
+main{padding:20px;display:flex;flex-direction:column;gap:14px}section{background:#fff;border-radius:24px;padding:20px}section.me{outline:3px solid #28272E}h2{font-size:21px;margin-bottom:12px}
+.b{display:flex;width:100%;border:0;cursor:pointer;font-family:inherit;align-items:center;justify-content:center;min-height:54px;border-radius:18px;background:#D39E9A;color:#28272E;font-weight:800;text-decoration:none;font-size:18px}.b:disabled{opacity:.7;cursor:default}.b:focus-visible{outline:3px solid #28272E;outline-offset:3px}
+ol{padding-left:22px;margin-top:14px;display:grid;gap:4px}.warn{background:#28272E;color:#fff}.warn a{margin-top:12px}.n{font-size:15px;color:#5B5D6B;text-align:center}.say{margin-top:10px;font-weight:600}img.guide{width:100%;height:auto;border-radius:24px;display:block}</style></head>
+<body><header><div><h1>플랜크루</h1><p>혼자 세운 계획, 같이 크는 하루</p></div></header><main>
+<section class="warn" id="kakao" hidden><h2>카톡 안에서는 설치가 안 돼요</h2><p>아래 버튼으로 다른 브라우저에서 열어 주세요.</p><a class="b" id="out" href="#">다른 브라우저로 열기</a></section>
+<section id="android"><h2>갤럭시·안드로이드</h2><a class="b" href="./plancrew.apk" download>안드로이드 앱 받기</a><ol><li>받은 파일을 눌러 열어요.</li><li>막히면 설정에서 <b>이 출처 허용</b>을 켜요.</li><li><b>설치</b>를 누르면 끝이에요.</li></ol></section>
+<section id="windows"><h2>윈도우 PC</h2><button class="b" id="pc" type="button">윈도우 프로그램 받기</button><p class="say" id="pcsay" role="status" hidden></p><ol><li>받은 파일을 실행해요.</li><li>보호 창이 뜨면 이 페이지에서 받은 파일인지 확인하고 <b>추가 정보 → 실행</b>을 눌러요.</li></ol></section>
+<section id="ios"><h2>아이폰·아이패드</h2><a class="b" href="./">플랜크루 열기</a><ol><li>사파리에서 열어요.</li><li>공유 버튼을 누르고 <b>홈 화면에 추가</b>를 골라요.</li></ol></section>
+<img class="guide" src="guide.jpg" width="1080" height="2505" loading="lazy" alt="플랜크루 소개. 계획을 지키면 캐릭터가 자라고, 크루에서 친구와 함께 키워요. 일정과 알람, 홈 화면 위젯, 돌발 미션, 한 해 요약, 정리하기를 쓸 수 있어요. 내 일정은 크루원에게 보이지 않아요. 친구와 함께하려면 새 계정을 만들고 크루 들어가기에서 초대 코드를 넣어요.">
+<p class="n">폰과 PC에서 같은 아이디로 로그인하면 일정이 이어져요.</p></main>
+<script>
+const u = navigator.userAgent, me = /Android/.test(u) ? 'android' : /Windows/.test(u) ? 'windows' : /iPhone|iPad/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1) ? 'ios' : '';
+if (me) { const s = document.getElementById(me); s.classList.add('me'); document.getElementById('kakao').after(s); }
+if (/KAKAOTALK/i.test(u)) { document.getElementById('kakao').hidden = false; document.getElementById('out').href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href); }
+// 큰 파일은 올릴 수 있는 크기로 나눠 두었다가, 받을 때 하나로 합치고 원래 파일과 같은지 확인한다
+const pc = document.getElementById('pc'), say = document.getElementById('pcsay'), tell = t => { say.hidden = false; say.textContent = t; };
+pc.addEventListener('click', async () => {
+  pc.disabled = true;
+  try {
+    const info = await (await fetch('pc/info.json', { cache: 'no-store' })).json(), parts = []; let got = 0;
+    for (const name of info.parts) {
+      const r = await fetch('pc/' + name); if (!r.ok) throw new Error('받기');
+      const reader = r.body.getReader();
+      for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); got += value.length; tell(`받는 중 ${Math.floor(got / info.size * 100)}%. 창을 닫지 말아 주세요.`); }
+    }
+    const file = new Blob(parts, { type: 'application/octet-stream' }), sum = [...new Uint8Array(await crypto.subtle.digest('SHA-256', await file.arrayBuffer()))].map(x => x.toString(16).padStart(2, '0')).join('');
+    if (sum !== info.sha256) throw new Error('확인');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = 'plancrew-setup.exe'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    tell('다 받았어요. 받은 파일을 실행해 주세요.');
+  } catch { tell('끝까지 받지 못했어요. 인터넷을 확인하고 다시 눌러 주세요.'); }
+  pc.disabled = false;
+});
+</script></body></html>
