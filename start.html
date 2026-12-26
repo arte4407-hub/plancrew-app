@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>플랜크루 시작하기</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    main { width: min(100% - 32px, 880px); margin: 40px auto; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(24px, 7vw, 38px); }
+    h2 { font-size: 20px; }
+    nav, .platforms { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 16px; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding-inline: 8px; }
+    section { flex: 1 1 235px; border: 1px solid ButtonBorder; border-radius: 16px; padding: 16px; min-width: 0; overflow-wrap: anywhere; }
+    ol { padding-inline-start: 24px; margin-block: 10px; }
+    li + li { margin-block-start: 6px; }
+    .get { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+    .crew { margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>플랜크루 시작하기</h1>
+      <p>친구가 보낸 초대 코드가 있으면 따로 적어 두세요.</p>
+    </header>
+    <nav aria-label="사용하는 기기">
+      <a href="#android">안드로이드</a><a href="#pc">Windows PC</a><a href="#web">웹</a>
+    </nav>
+    <div class="platforms">
+      <section id="android">
+        <h2>안드로이드</h2>
+        <ol>
+          <li>안드로이드용 플랜크루 설치 파일을 받아요.</li>
+          <li>받은 파일을 열고 기기에서 안내하는 순서대로 설치해요.</li>
+          <li>홈 화면에서 플랜크루를 열어요.</li>
+        </ol>
+        <a class="get" href="https://github.com/arte4407-hub/plancrew-app/releases/latest/download/plancrew.apk">안드로이드 설치 파일 받기</a>
+      </section>
+      <section id="pc">
+        <h2>Windows PC</h2>
+        <ol>
+          <li>Windows용 플랜크루 설치 파일을 받아요.</li>
+          <li>받은 설치 파일을 실행해요.</li>
+          <li>시작 메뉴에서 플랜크루를 열어요.</li>
+        </ol>
+        <a class="get" href="https://github.com/arte4407-hub/plancrew-app/releases/latest/download/plancrew-setup.exe">Windows 설치 파일 받기</a>
+      </section>
+      <section id="web">
+        <h2>웹</h2>
+        <ol>
+          <li>브라우저에서 플랜크루 웹 주소를 열어요.</li>
+          <li>아이폰 Safari에서는 공유 버튼을 누르고 홈 화면에 추가를 골라요.</li>
+          <li>안드로이드 Chrome에서는 메뉴에서 홈 화면에 추가나 앱 설치를 골라요.</li>
+        </ol>
+        <a class="get" href="./">웹으로 열기</a>
+      </section>
+    </div>
+    <section class="crew" aria-labelledby="crew-title">
+      <h2 id="crew-title">친구와 함께 시작하기</h2>
+      <ol>
+        <li>플랜크루를 열고 계정을 만들거나 로그인해요.</li>
+        <li>시작 방법에서 친구와 함께를 골라요.</li>
+        <li>크루 들어가기에서 친구가 준 초대 코드를 넣어요.</li>
+      </ol>
+      <p>일정만 쓰려면 로그인 없이 시작할 수 있어요.</p>
+    </section>
+  </main>
+</body>
+</html>

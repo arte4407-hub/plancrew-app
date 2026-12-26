@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96">
+  <style>
+    .left,.right,.center { animation: hop .48s ease-out both; }
+    .right { animation-delay: .12s }
+    .center { animation-delay: .24s }
+    @keyframes hop {
+      0% { opacity:0; transform:translateY(18px) scale(.92); transform-origin:center bottom }
+      55% { opacity:1; transform:translateY(-7px) }
+      100% { opacity:1; transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .left,.right,.center { animation:none }
+    }
+  </style>
+  <defs>
+    <g id="friend">
+      <path d="M-4 34Q-16 13-1 21Q5 9 19 9Q22 21 12 33Z" fill="currentColor"/>
+      <path d="M-27 56C-27 39-15 28 0 28S27 39 27 56Q27 77 0 77T-27 56Z" fill="currentColor"/>
+      <ellipse cx="-9" cy="55" rx="2.7" ry="3.8" fill="var(--eyes)"/>
+      <ellipse cx="9" cy="55" rx="2.7" ry="3.8" fill="var(--eyes)"/>
+    </g>
+  </defs>
+  <rect width="128" height="96" rx="20" fill="#DB938D"/>
+  <g class="left" color="#28272E" style="--eyes:#fff"><use href="#friend" transform="translate(37 15) scale(.79)"/></g>
+  <g class="right" color="#28272E" style="--eyes:#fff"><use href="#friend" transform="translate(91 15) scale(.79)"/></g>
+  <g class="center" color="#fff" style="--eyes:#28272E"><use href="#friend" transform="translate(64 1) scale(1.08)"/></g>
+</svg>
