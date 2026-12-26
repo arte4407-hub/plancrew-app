@@ -1,0 +1,1 @@
+var e={title:`회의 이름`,date:`회의 날짜`,place:`장소`,people:`참석자`,discussion:`논의 내용`,decision:`결정 사항`,action:`할 일`,owner:`담당자`,due:`기한`,amount:`금액`,other:`그 밖에`,skip:`비워 두기`},t=[`decision`,`owner`,`due`,`amount`],n={transcriber:null,extractor:null};export{t as KEY_ROLES,e as ROLES,n as services};
