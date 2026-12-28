@@ -2,9 +2,17 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<script>
+// 웹 주소에 처음 온 사람에게는 앱 받기와 웹으로 쓰기를 고르는 화면을 먼저 보여 준다. 설치한 앱, 초대 링크, 쓰던 사람은 그대로 연다
+try {
+  if (/^https?:$/.test(location.protocol) && location.hostname !== 'localhost' && !location.search && !location.hash && !matchMedia('(display-mode: standalone)').matches && !navigator.standalone
+    && !['plancrew-web', 'CapacitorStorage.planner', 'CapacitorStorage.planner-auth', 'CapacitorStorage.plancrew-start-mode', 'CapacitorStorage.planner-link-hidden'].some(k => localStorage.getItem(k))) location.replace('start.html');
+} catch { /* 저장소를 못 쓰면 바로 앱을 연다 */ }
+</script>
 <title>플랜크루</title>
 <meta name="claude:search" content="연간, 월간, 주간, 일간 계획을 관리하는 한국어 일정 앱의 미리보기. 목표 진행률, 칸반 보드, 하위 할 일 체크, 완료 목록을 눌러볼 수 있고 흰 바탕에 파스텔 빨강 한 가지로 강조한다. 플래너, 캘린더, 투두 앱.">
 <meta name="robots" content="noindex">
+<meta property="og:title" content="플랜크루"><meta property="og:description" content="혼자 세운 계획, 같이 크는 하루"><meta property="og:image" content="https://arte4407-hub.github.io/plancrew-app/share.jpg"><meta property="og:url" content="https://arte4407-hub.github.io/plancrew-app/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FAF3EB">
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,8 +21,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="플랜크루">
-  <script type="module" crossorigin src="./assets/index--cyBx4eY.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BBsoPnlM.css">
+  <script type="module" crossorigin src="./assets/index-B2kKlpQx.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B2zM9FCI.css">
 </head>
 <body><div id="root"><main class="start-page"><section class="card start-card">
 <img src="plancrew-loading.svg" alt="" width="112" height="84">
