@@ -1,6 +1,6 @@
 {
-  "name": "플랜크루",
-  "short_name": "플랜크루",
+  "name": "오늘몽",
+  "short_name": "오늘몽",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
@@ -19,6 +19,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "id": "./"
