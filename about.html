@@ -15,6 +15,7 @@ h1{font-size:clamp(38px,10vw,64px);margin-top:40px;letter-spacing:-.04em}.top p{
 section{padding-block:44px}.lead{margin-top:10px;color:var(--sub);max-width:34em}
 .talk{margin-top:24px;display:grid;gap:12px}.me{justify-self:end;max-width:min(88%,430px);background:var(--deep);color:var(--cream);border-radius:22px 22px 6px 22px;padding:14px 18px;font-size:18px}
 .got{background:var(--surface);border-radius:22px;padding:8px 18px;max-width:520px}.got li{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;min-height:54px}.got li+li{border-top:1px solid var(--line)}.got time{font-variant-numeric:tabular-nums;color:var(--sub)}.got b{font-weight:700}
+.pets-say{max-width:min(88%,430px);background:var(--surface);border-radius:22px 22px 22px 6px;padding:14px 18px;font-size:18px}
 .note{font-size:15px;color:var(--sub)}
 .ways{margin-top:28px;display:grid;gap:22px}.ways p{color:var(--sub);margin-top:4px}
 .cals{margin-top:24px;display:grid;gap:14px}.cal{background:var(--surface);border-radius:8px 22px 22px 8px;border-left:8px solid var(--c);padding:18px 20px}.cal>p{color:var(--sub);margin-top:2px}.cal li{padding-left:18px;position:relative;margin-top:8px}.cal li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--c)}
@@ -30,14 +31,18 @@ section{padding-block:44px}.lead{margin-top:10px;color:var(--sub);max-width:34em
 <div class="talk"><p class="me">다음 주 월수금 저녁 7시에 헬스 넣어 줘. 수요일만 8시로.</p><ul class="got" aria-label="캘린더에 들어간 일정"><li><time>월 19:00</time><b>헬스</b><span>운동</span></li><li><time>수 20:00</time><b>헬스</b><span>운동</span></li><li><time>금 19:00</time><b>헬스</b><span>운동</span></li></ul><p class="note">예시 화면이에요. 클로드 계정이 있어야 하고, 처음 한 번만 연결하면 돼요.</p></div>
 <div class="ways"><div><h3>클로드에게 맡기기</h3><p>넣기, 옮기기, 여러 개 한꺼번에 바꾸기까지 말로 해요.</p></div><div><h3>GPT 답변 붙여 넣기</h3><p>안내 문구를 복사해 GPT에 묻고, 받은 답을 붙여 넣으면 일정으로 들어가요.</p></div><div><h3>AI 없이도 한 줄로</h3><p>“내일 3시 치과”라고 적으면 앱이 날짜와 시간을 알아들어요.</p></div></div>
 <p class="note" style="margin-top:20px">AI가 한꺼번에 넣거나 바꾼 일정은 24시간 안에 되돌릴 수 있어요.</p></div></section>
+<section><div class="in"><h2>쓸수록 펫이 나를 알아가요</h2><p class="lead">펫에게 물어보면 내 일정에서 찾아 답해 줘요. 자꾸 미루는 일과 걸리는 시간도 배워서 먼저 말을 걸어요.</p>
+<div class="talk"><p class="me">미용실 언제 갔지?</p><p class="pets-say">마지막은 11월 14일 토요일이야. 6주 전이네.</p><p class="pets-say">빨래를 두 번 뒤로 옮겼네. 비슷한 일은 토요일에 잘 끝내던데, 그때로 할까?</p><p class="note">예시 화면이에요. 정해진 질문에 답하고, 일정은 내가 버튼을 눌렀을 때만 바꿔요. 배운 것은 내 기기에만 있어요.</p></div>
+<div class="ways"><div><h3>날마다 자라는 펫</h3><p>그날 할 일을 모두 끝내면 1칸 자라요. 못 끝낸 날이 있어도 줄지 않아요.</p></div><div><h3>수첩에 쌓이는 재주</h3><p>나를 하나 알게 될 때마다 재주가 생기고, 일주일 일기도 써요.</p></div><div><h3>달력에 붙이는 스티커</h3><p>날짜 색과 종이 무늬를 고르고, 직접 키운 펫을 스티커로 붙여요.</p></div></div></div></section>
 <section><div class="in"><h2>누구와 쓰는지에 따라 달라져요</h2><p class="lead">왼쪽 위 이름을 누르면 캘린더를 바꿀 수 있어요.</p><div class="cals">
-<article class="cal" style="--c:#D39E9A"><h3>내 하루</h3><p>나만 보는 캘린더</p><ul><li>일간, 주간, 월간, 연간 보기와 홈 화면 위젯</li><li>플랜펫이 오늘 챙길 것을 먼저 말해 줘요</li><li>눈 버튼을 누르면 일정 제목이 가려져요</li></ul></article>
-<article class="cal" style="--c:#8E7CB0"><h3>크루</h3><p>같이 계획을 지키는 사이</p><ul><li>크루 절반 이상이 하루를 다 끝내면 크루 펫이 자라요</li><li>이름을 숨기고 돌발 미션을 보내요</li><li>서로의 일정은 보이지 않아요</li></ul></article>
-<article class="cal" style="--c:#6F9A7C"><h3>친구</h3><p>만날 날 정하는 캘린더</p><ul><li>모이자: 모두 되는 시간을 찾아 투표해요</li><li>몰래 심심해: 누군지 숨기고 미션을 주고받아요</li></ul></article>
+<article class="cal" style="--c:#D39E9A"><h3>내 하루</h3><p>나만 보는 캘린더</p><ul><li>일간, 주간, 월간, 연간 보기와 홈 화면 위젯</li><li>PC에서는 달력이 모니터에 꽉 차게 펼쳐져요</li><li>플랜펫이 오늘 챙길 것을 먼저 말해 줘요</li><li>눈 버튼을 누르면 일정 제목이 가려져요</li></ul></article>
+<article class="cal" style="--c:#7A8F4E"><h3>학습</h3><p>시험을 준비하는 캘린더</p><ul><li>시험일과 분량을 적으면 내 일정이 없는 시간에 공부를 나눠 줘요</li><li>타이머로 재고, 끝낸 만큼 기록해요</li><li>밀리면 남은 분량을 다시 나눠요</li></ul></article>
+<article class="cal" style="--c:#8E7CB0"><h3>크루</h3><p>같이 계획을 지키는 사이</p><ul><li>크루 절반 이상이 하루를 다 끝내면 크루 펫이 자라요</li><li>이름을 숨기고 돌발 미션을 보내요. 받는 사람의 생활에 맞는 미션이 가요</li><li>서로의 일정은 보이지 않아요</li></ul></article>
+<article class="cal" style="--c:#6F9A7C"><h3>친구</h3><p>만날 날 정하는 캘린더</p><ul><li>모이자: 모두 되는 시간을 찾아 투표해요</li><li>심심해: 누군지 숨기고 미션을 받아요</li><li>돌발 미션: 친구 한 명을 골라 보내요</li></ul></article>
 <article class="cal" style="--c:#C9A24B"><h3>모임</h3><p>동아리와 정기 모임</p><ul><li>다음 모임이 언제, 어디인지 바로 보여요</li><li>장소와 준비물을 함께 적어요</li></ul></article>
-<article class="cal" style="--c:#C96F6B"><h3>커플</h3><p>둘만 쓰는 캘린더</p><ul><li>기념일까지 며칠 남았는지 세어 줘요</li><li>돌발 미션을 보내고 둘이 함께 끝내요</li></ul></article>
-<article class="cal" style="--c:#5F86B3"><h3>회사</h3><p>팀 일정만 깔끔하게</p><ul><li>회의와 마감을 나눠서 넣어요</li><li>회의 링크와 안건을 함께 적어요</li><li>팀 일정과 내 하루를 바로 오가요</li></ul></article>
+<article class="cal" style="--c:#C96F6B"><h3>커플</h3><p>둘만 쓰는 캘린더</p><ul><li>기념일까지 며칠 남았는지 세어 줘요</li><li>돌발 미션을 둘 다 끝내면 커플펫이 자라요</li></ul></article>
+<article class="cal" style="--c:#5F86B3"><h3>회사</h3><p>팀 일정만 깔끔하게</p><ul><li>회의와 마감을 나눠서 넣어요</li><li>회의 링크와 안건을 함께 적어요</li><li>캘린더를 만든 사람이 담당자와 업무 지시를 적어요</li></ul></article>
 </div></div></section>
-<section class="safe"><div class="in"><h2>내 일정은 나만 봐요</h2><ul><li>친구, 커플, 회사와 함께 써도 내 하루의 일정은 보이지 않아요.</li><li>공유 캘린더에는 거기에 직접 넣은 일정만 보여요.</li><li>AI는 내가 직접 연결했을 때만 일정을 읽고 넣을 수 있고, 언제든 끊을 수 있어요.</li></ul></div></section>
+<section class="safe"><div class="in"><h2>내 일정은 나만 봐요</h2><ul><li>친구, 커플, 회사와 함께 써도 내 하루의 일정은 보이지 않아요.</li><li>공유 캘린더에서 내 일정을 같이 띄워도 나에게만 보여요.</li><li>펫이 배운 것, 학습 기록, 달력 꾸미기는 내 기기에만 저장돼요.</li><li>AI는 내가 직접 연결했을 때만 일정을 읽고 넣을 수 있고, 언제든 끊을 수 있어요.</li></ul></div></section>
 <section class="end"><div class="in"><h2>오늘 일정 하나부터 적어 보세요</h2><div class="go"><a class="b" href="start.html">앱으로 받기</a><a class="b two" href="./" id="web">웹으로 바로 쓰기</a></div><p class="note" style="margin-top:16px">안드로이드, 윈도우, 웹에서 같은 아이디로 이어서 써요. 아이폰은 웹으로 쓸 수 있어요.</p></div></section>
 </main><script>document.getElementById('web').addEventListener('click', () => { try { localStorage.setItem('plancrew-web', '1'); } catch { /* 저장소를 못 써도 앱은 열린다 */ } });</script></body></html>
