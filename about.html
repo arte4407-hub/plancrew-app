@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>오늘몽 소개</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1A3A3A">
+<meta name="description" content="말하면 정리되고, 지키면 펫이 자라는 캘린더">
+<meta property="og:title" content="오늘몽"><meta property="og:description" content="말하면 정리되고, 지키면 펫이 자라는 캘린더"><meta property="og:image" content="https://arte4407-hub.github.io/plancrew-app/share.jpg"><meta property="og:url" content="https://arte4407-hub.github.io/plancrew-app/about.html">
+<link rel="icon" href="icon-180.png">
+<style>
+:root{color-scheme:light dark;--deep:#1A3A3A;--cream:#F8E8D2;--sage:#8FB0A3;--bg:light-dark(#FAF3EB,#1D1917);--surface:light-dark(#FFF,#2A2521);--ink:light-dark(#28272E,#F4F0F3);--sub:light-dark(#5B5D6B,#CBC0B7);--line:light-dark(#EBE0D4,#4A413A);--btn:light-dark(#1A3A3A,#8FB0A3);--on:light-dark(#F8E8D2,#142C2C)}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.in{max-width:880px;margin:auto;padding-inline:20px}h1,h2,h3{line-height:1.25;letter-spacing:-.02em}h2{font-size:30px}h3{font-size:20px}ul{list-style:none;padding:0}
+.top{background:var(--deep);color:var(--cream);padding-top:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}.brand img{border-radius:10px}
+h1{font-size:clamp(38px,10vw,64px);margin-top:40px;letter-spacing:-.04em}.top p{margin-top:14px;font-size:18px;max-width:30em}
+.pets{display:flex;justify-content:center;align-items:flex-end;margin-top:20px}.pet{position:relative;width:31%;max-width:210px;margin-inline:-1%}.pet:nth-child(2){width:38%;max-width:260px}.pet img{display:block;width:100%}.pet img+img{position:absolute;inset:0}
+.floor{height:26px;background:var(--bg);margin-top:-26px}.pets{position:relative;z-index:1}
+section{padding-block:44px}.lead{margin-top:10px;color:var(--sub);max-width:34em}
+.talk{margin-top:24px;display:grid;gap:12px}.me{justify-self:end;max-width:min(88%,430px);background:var(--deep);color:var(--cream);border-radius:22px 22px 6px 22px;padding:14px 18px;font-size:18px}
+.got{background:var(--surface);border-radius:22px;padding:8px 18px;max-width:520px}.got li{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;min-height:54px}.got li+li{border-top:1px solid var(--line)}.got time{font-variant-numeric:tabular-nums;color:var(--sub)}.got b{font-weight:700}
+.note{font-size:15px;color:var(--sub)}
+.ways{margin-top:28px;display:grid;gap:22px}.ways p{color:var(--sub);margin-top:4px}
+.diff{margin-top:22px;width:100%;border-collapse:collapse;table-layout:fixed}.diff th,.diff td{padding:14px 8px 14px 0;text-align:left;vertical-align:top;border-top:1px solid var(--line)}.diff thead td{border:0}.diff thead th{border:0;font-size:15px;color:var(--sub)}.diff td{color:var(--sub)}.diff td:last-child{color:var(--ink);font-weight:700}.diff tbody th{width:25%}
+.cals{margin-top:24px;display:grid;gap:14px}.cal{background:var(--surface);border-radius:8px 22px 22px 8px;border-left:8px solid var(--c);padding:18px 20px}.cal>p{color:var(--sub);margin-top:2px}.cal li{padding-left:18px;position:relative;margin-top:8px}.cal li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--c)}
+.safe{background:var(--deep);color:var(--cream)}.safe ul{margin-top:16px;display:grid;gap:10px}.safe li{padding-top:10px;border-top:1px solid #8FB0A355}
+.end{text-align:center}.go{display:flex;flex-direction:column;gap:10px;max-width:380px;margin:22px auto 0}.b{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:18px;font-size:18px;font-weight:800;text-decoration:none;background:var(--btn);color:var(--on)}.b.two{background:transparent;color:var(--ink);border:1px solid var(--line)}.b:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+@media(min-width:720px){.ways{grid-template-columns:repeat(3,1fr)}.cals{grid-template-columns:1fr 1fr}section{padding-block:64px}h2{font-size:36px}}
+</style></head><body>
+<header class="top"><div class="in"><div class="brand"><img src="icon-180.png" alt="" width="40" height="40">오늘몽</div>
+<h1>말하면 정리되고,<br>지키면 자라요</h1><p>일정을 AI에게 말로 맡기고, 계획을 지킨 날마다 내 펫이 자라는 캘린더예요.</p>
+<div class="pets" role="img" aria-label="오늘몽의 펫 달콩, 돌모찌, 가시콩"><span class="pet"><img src="pet/dalkong4-joy-b.webp" alt=""><img src="pet/dalkong4-joy-o.webp" alt=""></span><span class="pet"><img src="pet/dolmochi4-joy-b.webp" alt=""><img src="pet/dolmochi4-joy-o.webp" alt=""></span><span class="pet"><img src="pet/gasikong4-joy-b.webp" alt=""><img src="pet/gasikong4-joy-o.webp" alt=""></span></div></div><div class="floor"></div></header>
+<main>
+<section><div class="in"><h2>AI에게 말하면 일정이 돼요</h2><p class="lead">날짜와 시간을 하나씩 고르지 않아도 돼요. 쓰던 클로드를 오늘몽에 연결하면, 대화하듯 말한 일정이 내 캘린더에 들어가요.</p>
+<div class="talk"><p class="me">다음 주 월수금 저녁 7시에 헬스 넣어 줘. 수요일만 8시로.</p><ul class="got" aria-label="캘린더에 들어간 일정"><li><time>월 19:00</time><b>헬스</b><span>운동</span></li><li><time>수 20:00</time><b>헬스</b><span>운동</span></li><li><time>금 19:00</time><b>헬스</b><span>운동</span></li></ul><p class="note">예시 화면이에요. 클로드 계정이 있어야 하고, 처음 한 번만 연결하면 돼요.</p></div>
+<div class="ways"><div><h3>클로드에게 맡기기</h3><p>넣기, 옮기기, 여러 개 한꺼번에 바꾸기까지 말로 해요.</p></div><div><h3>GPT 답변 붙여 넣기</h3><p>안내 문구를 복사해 GPT에 묻고, 받은 답을 붙여 넣으면 일정으로 들어가요.</p></div><div><h3>AI 없이도 한 줄로</h3><p>“내일 3시 치과”라고 적으면 앱이 날짜와 시간을 알아들어요.</p></div></div>
+<p class="note" style="margin-top:20px">AI가 한꺼번에 넣거나 바꾼 일정은 24시간 안에 되돌릴 수 있어요.</p></div></section>
+<section><div class="in"><h2>보통 캘린더와 이게 달라요</h2>
+<table class="diff"><thead><tr><td></td><th scope="col">보통 캘린더</th><th scope="col">오늘몽</th></tr></thead><tbody>
+<tr><th scope="row">일정 넣기</th><td>칸을 하나씩 채워요</td><td>AI에게 말하거나 한 줄로 적어요</td></tr>
+<tr><th scope="row">많이 바꾸기</th><td>하나씩 열어서 고쳐요</td><td>한 번에 바꾸고 되돌릴 수 있어요</td></tr>
+<tr><th scope="row">함께 쓰기</th><td>누구와 써도 같은 화면</td><td>친구, 커플, 회사마다 기능이 달라요</td></tr>
+<tr><th scope="row">계속하기</th><td>알림이 와요</td><td>지킨 날마다 펫이 자라요</td></tr></tbody></table></div></section>
+<section><div class="in"><h2>누구와 쓰는지에 따라 달라져요</h2><p class="lead">왼쪽 위 이름을 누르면 캘린더를 바꿀 수 있어요.</p><div class="cals">
+<article class="cal" style="--c:#D39E9A"><h3>내 하루</h3><p>나만 보는 캘린더</p><ul><li>일간, 주간, 월간, 연간 보기와 홈 화면 위젯</li><li>플랜펫이 오늘 챙길 것을 먼저 말해 줘요</li><li>눈 버튼을 누르면 일정 제목이 가려져요</li></ul></article>
+<article class="cal" style="--c:#8E7CB0"><h3>크루</h3><p>같이 계획을 지키는 사이</p><ul><li>크루 절반 이상이 하루를 다 끝내면 크루 펫이 자라요</li><li>이름을 숨기고 돌발 미션을 보내요</li><li>서로의 일정은 보이지 않아요</li></ul></article>
+<article class="cal" style="--c:#6F9A7C"><h3>친구</h3><p>만날 날 정하는 캘린더</p><ul><li>모이자: 모두 되는 시간을 찾아 투표해요</li><li>몰래 심심해: 누군지 숨기고 미션을 주고받아요</li></ul></article>
+<article class="cal" style="--c:#C9A24B"><h3>모임</h3><p>동아리와 정기 모임</p><ul><li>다음 모임이 언제, 어디인지 바로 보여요</li><li>장소와 준비물을 함께 적어요</li></ul></article>
+<article class="cal" style="--c:#C96F6B"><h3>커플</h3><p>둘만 쓰는 캘린더</p><ul><li>기념일까지 며칠 남았는지 세어 줘요</li><li>돌발 미션을 보내고 둘이 함께 끝내요</li></ul></article>
+<article class="cal" style="--c:#5F86B3"><h3>회사</h3><p>팀 일정만 깔끔하게</p><ul><li>회의와 마감을 나눠서 넣어요</li><li>회의 링크와 안건을 함께 적어요</li><li>팀 일정과 내 하루를 바로 오가요</li></ul></article>
+</div></div></section>
+<section class="safe"><div class="in"><h2>내 일정은 나만 봐요</h2><ul><li>친구, 커플, 회사와 함께 써도 내 하루의 일정은 보이지 않아요.</li><li>공유 캘린더에는 거기에 직접 넣은 일정만 보여요.</li><li>AI는 내가 직접 연결했을 때만 일정을 읽고 넣을 수 있고, 언제든 끊을 수 있어요.</li></ul></div></section>
+<section class="end"><div class="in"><h2>오늘 일정 하나부터 적어 보세요</h2><div class="go"><a class="b" href="start.html">앱으로 받기</a><a class="b two" href="./" id="web">웹으로 바로 쓰기</a></div><p class="note" style="margin-top:16px">안드로이드, 윈도우, 웹에서 같은 아이디로 이어서 써요. 아이폰은 웹으로 쓸 수 있어요.</p></div></section>
+</main><script>document.getElementById('web').addEventListener('click', () => { try { localStorage.setItem('plancrew-web', '1'); } catch { /* 저장소를 못 써도 앱은 열린다 */ } });</script></body></html>
