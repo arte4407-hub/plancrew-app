@@ -1,0 +1,1 @@
+var e=new URL(`om-gaegu-korean-700-BnzYe_mk.woff2`,import.meta.url).href;export{e as default};

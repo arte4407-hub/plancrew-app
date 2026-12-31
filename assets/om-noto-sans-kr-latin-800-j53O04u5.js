@@ -1,0 +1,1 @@
+var e=new URL(`om-noto-sans-kr-latin-800-BWVOZGiA.woff2`,import.meta.url).href;export{e as default};

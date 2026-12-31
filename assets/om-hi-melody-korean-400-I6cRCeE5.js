@@ -1,0 +1,1 @@
+var e=new URL(`om-hi-melody-korean-400-C5rtb0X1.woff2`,import.meta.url).href;export{e as default};

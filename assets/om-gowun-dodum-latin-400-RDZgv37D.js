@@ -1,0 +1,1 @@
+var e=new URL(`om-gowun-dodum-latin-400-P2vNLyki.woff2`,import.meta.url).href;export{e as default};

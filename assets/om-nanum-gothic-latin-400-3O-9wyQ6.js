@@ -1,0 +1,1 @@
+var e=new URL(`om-nanum-gothic-latin-400-B8isag2A.woff2`,import.meta.url).href;export{e as default};

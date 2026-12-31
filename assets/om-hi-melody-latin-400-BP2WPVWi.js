@@ -1,0 +1,1 @@
+var e=new URL(`om-hi-melody-latin-400-stU7U3Q-.woff2`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`om-noto-sans-kr-korean-800-pP88gAnc.woff2`,import.meta.url).href;export{e as default};

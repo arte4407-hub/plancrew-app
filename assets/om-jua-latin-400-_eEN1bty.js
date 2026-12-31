@@ -1,0 +1,1 @@
+var e=new URL(`om-jua-latin-400-BbH7zQq2.woff2`,import.meta.url).href;export{e as default};

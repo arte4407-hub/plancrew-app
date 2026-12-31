@@ -1,0 +1,1 @@
+var e=new URL(`om-nanum-pen-script-latin-400-BJwyyAnx.woff2`,import.meta.url).href;export{e as default};

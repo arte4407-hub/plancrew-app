@@ -1,0 +1,1 @@
+var e=new URL(`om-gamja-flower-latin-400-BV5uxhRv.woff2`,import.meta.url).href;export{e as default};

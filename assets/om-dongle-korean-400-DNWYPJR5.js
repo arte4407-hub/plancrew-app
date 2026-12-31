@@ -1,0 +1,1 @@
+var e=new URL(`om-dongle-korean-400-CTTLCuYK.woff2`,import.meta.url).href;export{e as default};

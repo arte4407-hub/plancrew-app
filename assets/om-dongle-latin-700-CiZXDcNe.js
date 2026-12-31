@@ -1,0 +1,1 @@
+var e=new URL(`om-dongle-latin-700-mq2Ai2U8.woff2`,import.meta.url).href;export{e as default};

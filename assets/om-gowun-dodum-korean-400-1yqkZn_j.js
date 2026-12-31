@@ -1,0 +1,1 @@
+var e=new URL(`om-gowun-dodum-korean-400-CSxjDoho.woff2`,import.meta.url).href;export{e as default};

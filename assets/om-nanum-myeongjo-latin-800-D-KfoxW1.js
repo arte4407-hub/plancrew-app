@@ -1,0 +1,1 @@
+var e=new URL(`om-nanum-myeongjo-latin-800-1KLkd7Sp.woff2`,import.meta.url).href;export{e as default};

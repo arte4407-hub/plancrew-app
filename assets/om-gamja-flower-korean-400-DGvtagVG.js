@@ -1,0 +1,1 @@
+var e=new URL(`om-gamja-flower-korean-400-BdQ3XBpg.woff2`,import.meta.url).href;export{e as default};

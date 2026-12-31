@@ -1,0 +1,1 @@
+var e=new URL(`om-nanum-pen-script-korean-400-Ch3km6_8.woff2`,import.meta.url).href;export{e as default};

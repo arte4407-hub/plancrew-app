@@ -1,0 +1,1 @@
+var e=new URL(`om-gowun-batang-latin-400-HlYOCN_y.woff2`,import.meta.url).href;export{e as default};

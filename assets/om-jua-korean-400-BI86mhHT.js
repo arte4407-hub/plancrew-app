@@ -1,0 +1,1 @@
+var e=new URL(`om-jua-korean-400-BCFZ4DtU.woff2`,import.meta.url).href;export{e as default};

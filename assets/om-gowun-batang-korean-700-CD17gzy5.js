@@ -1,0 +1,1 @@
+var e=new URL(`om-gowun-batang-korean-700-WnwQ0qSe.woff2`,import.meta.url).href;export{e as default};
